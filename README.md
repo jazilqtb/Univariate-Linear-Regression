@@ -242,18 +242,3 @@ di mana `α` adalah learning rate dan `m` adalah jumlah sampel.
 Proyek ini bukan sekadar tugas; ada proses berpikir dan keputusan desain yang cukup panjang di baliknya — mulai dari memilih pendekatan algoritma, merancang struktur kode, hingga menemukan dan memperbaiki tiga bug yang tidak terlihat di permukaan.
 
 Untuk membaca selengkapnya — mengapa saya memilih gradient descent daripada normal equation, mengapa OOP, mengapa `.npz` untuk model persistence, dan bug apa saja yang ditemukan — silakan baca **[DECISIONS.md](./DECISIONS.md)**.
-
----
-
-## 📬 Kontak
-
-**[Nama Anda]**
-- GitHub: [@username-anda](https://github.com/username-anda)
-- LinkedIn: [linkedin.com/in/username-anda](https://linkedin.com/in/username-anda)
-- Email: your.email@example.com
-
----
-
-## 📄 License
-
-Proyek ini menggunakan lisensi [MIT](LICENSE).
